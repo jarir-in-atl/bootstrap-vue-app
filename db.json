@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "name": "Jarir",
+      "email": "jaririnatl@gmail.com",
+      "password": "123456",
+      "id": 1
+    }
+  ],
+  "messages": [
+    {
+      "name": "Jarir",
+      "email": "jaririnatl@gmail.com",
+      "subject": "Test Message",
+      "message": "Hello, This is a test message.",
+      "id": 1
+    }
+  ]
+}
